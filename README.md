@@ -79,8 +79,8 @@ CrewAI_Customer_Support/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/raj230987-star/CrewAI_Customer_Support.git
-cd CrewAI_Customer_Support
+git clone https://github.com/raj230987-star/Buildathon_CrewAI_Customer_Support.git
+cd Buildathon_CrewAI_Customer_Support
 ```
 
 ### 2. Create a virtual environment
