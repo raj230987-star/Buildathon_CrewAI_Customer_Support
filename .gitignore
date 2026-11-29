@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated support records
+answers.txt
+
+# IDE settings
+.vscode/
+
+# CrewAI local data
+.crewai/
+
+# Demo video files
+*.mp4
